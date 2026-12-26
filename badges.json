@@ -682,5 +682,18 @@
     "badges": [
       "https://i.imgur.com/33tENEQ.png"
     ]
+  },
+  {
+    "shortId": "FALCON",
+    "gradient": {
+      "rot": "90deg",
+      "stops": [
+        "#C2185B 0%",
+        "#FFFFFF 100%"
+      ]
+    },
+    "badges": [
+      "https://i.imgur.com/lOVxDk0.png"
+    ]
   }
 ]
